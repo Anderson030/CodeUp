@@ -2,12 +2,9 @@ EduTrack — Mini README for Diagrams
 
 This repo includes two PlantUML diagrams to quickly understand the system’s architecture and data model.
 
-<img width="1520" height="981" alt="CLASS" src="https://github.com/user-attachments/assets/e6ba1745-5a44-4293-89e1-cb618c4b993b" />
-<img width="692" height="382" alt="DER" src="https://github.com/user-attachments/assets/a622d15c-3045-4f66-a3b3-031ba3a54cf6" />
-
-
-
 1) Class Diagram (UML)
+
+<img width="1520" height="981" alt="CLASS" src="https://github.com/user-attachments/assets/e6ba1745-5a44-4293-89e1-cb618c4b993b" />
 
 Purpose: Show code structure and dependencies between layers.
 
@@ -24,6 +21,8 @@ How to read: Controllers → Services → Repositories → Entities.
 DTOs are used to expose/receive data without coupling controllers to entities.
 
 2) ER Diagram (Database)
+
+<img width="692" height="382" alt="DER" src="https://github.com/user-attachments/assets/a622d15c-3045-4f66-a3b3-031ba3a54cf6" />
 
 Purpose: Describe the logical database model.
 
